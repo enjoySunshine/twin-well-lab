@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1020" viewBox="0 0 1560 1020" role="img" aria-label="Twin-well floor cut into fourteen triangles">
+<rect width="1560" height="1020" fill="#ffffff"/>
+<text x="780" y="42" text-anchor="middle" font-family="DejaVu Sans" font-size="28" font-weight="800" fill="#0f172a" opacity="1">Twin-Well Floor · Fourteen-Piece Cut</text>
+<text x="780" y="68" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="400" fill="#64748b" opacity="1">Outer frame 18 × 12 = 216; two 4 × 4 wells remove 32; remaining floor = 184</text>
+<g><line x1="100" y1="610" x2="100" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="100" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">0</text>
+  <line x1="180" y1="610" x2="180" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="180" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">2</text>
+  <line x1="260" y1="610" x2="260" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="260" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">4</text>
+  <line x1="340" y1="610" x2="340" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="340" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">6</text>
+  <line x1="420" y1="610" x2="420" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="420" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">8</text>
+  <line x1="500" y1="610" x2="500" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="500" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">10</text>
+  <line x1="580" y1="610" x2="580" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="580" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">12</text>
+  <line x1="660" y1="610" x2="660" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="660" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">14</text>
+  <line x1="740" y1="610" x2="740" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="740" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">16</text>
+  <line x1="820" y1="610" x2="820" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="820" y="632" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">18</text>
+  <line x1="100" y1="610" x2="820" y2="610" stroke="#eef2f7" stroke-width="1"/>
+  <text x="88" y="614" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">0</text>
+  <line x1="100" y1="530" x2="820" y2="530" stroke="#eef2f7" stroke-width="1"/>
+  <text x="88" y="534" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">2</text>
+  <line x1="100" y1="450" x2="820" y2="450" stroke="#eef2f7" stroke-width="1"/>
+  <text x="88" y="454" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">4</text>
+  <line x1="100" y1="370" x2="820" y2="370" stroke="#eef2f7" stroke-width="1"/>
+  <text x="88" y="374" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">6</text>
+  <line x1="100" y1="290" x2="820" y2="290" stroke="#eef2f7" stroke-width="1"/>
+  <text x="88" y="294" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">8</text>
+  <line x1="100" y1="210" x2="820" y2="210" stroke="#eef2f7" stroke-width="1"/>
+  <text x="88" y="214" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">10</text>
+  <line x1="100" y1="130" x2="820" y2="130" stroke="#eef2f7" stroke-width="1"/>
+  <text x="88" y="134" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="400" fill="#94a3b8" opacity="1">12</text></g>
+<polygon points="340.0,530.0 500.0,450.0 500.0,290.0" fill="#4e79a7" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="660.0,450.0 500.0,450.0 340.0,530.0" fill="#f28e2b" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="340.0,530.0 180.0,530.0 100.0,610.0" fill="#e15759" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="340.0,530.0 100.0,610.0 820.0,610.0" fill="#76b7b2" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="100.0,130.0 100.0,610.0 180.0,530.0" fill="#59a14f" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="100.0,130.0 180.0,530.0 180.0,370.0" fill="#edc948" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="100.0,130.0 180.0,370.0 340.0,370.0" fill="#b07aa1" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="340.0,370.0 340.0,530.0 500.0,290.0" fill="#ff9da7" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="660.0,450.0 340.0,530.0 820.0,610.0" fill="#9c755f" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="660.0,450.0 820.0,610.0 820.0,130.0" fill="#bab0ac" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="100.0,130.0 340.0,370.0 500.0,290.0" fill="#2f6b4f" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="100.0,130.0 500.0,290.0 660.0,290.0" fill="#1f77b4" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="660.0,290.0 660.0,450.0 820.0,130.0" fill="#d62728" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<polygon points="660.0,290.0 820.0,130.0 100.0,130.0" fill="#9467bd" fill-opacity="0.24" stroke="#334155" stroke-width="1.25" stroke-linejoin="round"/>
+<rect x="180" y="370" width="160" height="160" fill="#ffffff" stroke="#0f172a" stroke-width="2.6"/>
+<rect x="500" y="290" width="160" height="160" fill="#ffffff" stroke="#0f172a" stroke-width="2.6"/>
+<rect x="100" y="130" width="720" height="480" fill="none" stroke="#0f172a" stroke-width="3.2"/>
+<circle cx="100" cy="610" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="820" cy="610" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="820" cy="130" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="100" cy="130" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="180" cy="530" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="340" cy="530" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="340" cy="370" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="180" cy="370" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="500" cy="450" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="660" cy="450" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="660" cy="290" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="500" cy="290" r="4.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+<text x="90" y="602" text-anchor="end" font-family="DejaVu Sans" font-size="13" font-weight="700" fill="#0f172a" opacity="1">(0,0)</text>
+<text x="830" y="602" text-anchor="start" font-family="DejaVu Sans" font-size="13" font-weight="700" fill="#0f172a" opacity="1">(18,0)</text>
+<text x="830" y="120" text-anchor="start" font-family="DejaVu Sans" font-size="13" font-weight="700" fill="#0f172a" opacity="1">(18,12)</text>
+<text x="90" y="120" text-anchor="end" font-family="DejaVu Sans" font-size="13" font-weight="700" fill="#0f172a" opacity="1">(0,12)</text>
+<line x1="247" y1="450" x2="273" y2="450" stroke="#dc2626" stroke-width="2.4"/>
+<line x1="260" y1="437" x2="260" y2="463" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="260" cy="450" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="260" y="426" text-anchor="middle" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#b91c1c" opacity="1">C_L = (4,4)</text>
+<text x="260" y="477" text-anchor="middle" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#64748b" opacity="1">empty 4 × 4</text>
+<line x1="567" y1="370" x2="593" y2="370" stroke="#dc2626" stroke-width="2.4"/>
+<line x1="580" y1="357" x2="580" y2="383" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="580" cy="370" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="580" y="346" text-anchor="middle" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#b91c1c" opacity="1">C_R = (12,6)</text>
+<text x="580" y="397" text-anchor="middle" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#64748b" opacity="1">empty 4 × 4</text>
+<circle cx="444.0" cy="442.0" r="16" fill="#4e79a7" stroke="#ffffff" stroke-width="2.5"/>
+<text x="444" y="442.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">1</text>
+<circle cx="528.0" cy="472.0" r="16" fill="#f28e2b" stroke="#ffffff" stroke-width="2.5"/>
+<text x="528" y="472.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">2</text>
+<circle cx="210.0" cy="552.0" r="16" fill="#e15759" stroke="#ffffff" stroke-width="2.5"/>
+<text x="210" y="552.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">3</text>
+<circle cx="420.0" cy="572.0" r="16" fill="#76b7b2" stroke="#ffffff" stroke-width="2.5"/>
+<text x="420" y="572.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">4</text>
+<circle cx="131.2" cy="400.0" r="16" fill="#59a14f" stroke="#ffffff" stroke-width="2.5"/>
+<text x="131.2" y="400.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">5</text>
+<circle cx="156.8" cy="341.2" r="16" fill="#edc948" stroke="#ffffff" stroke-width="2.5"/>
+<text x="156.8" y="341.70000000000005" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">6</text>
+<circle cx="210.0" cy="288.0" r="16" fill="#b07aa1" stroke="#ffffff" stroke-width="2.5"/>
+<text x="210" y="288.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">7</text>
+<circle cx="372.8" cy="377.2" r="16" fill="#ff9da7" stroke="#ffffff" stroke-width="2.5"/>
+<text x="372.8" y="377.7" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">8</text>
+<circle cx="610.0" cy="524.0" r="16" fill="#9c755f" stroke="#ffffff" stroke-width="2.5"/>
+<text x="610" y="524.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">9</text>
+<circle cx="766.0" cy="388.0" r="16" fill="#bab0ac" stroke="#ffffff" stroke-width="2.5"/>
+<text x="766" y="388.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">10</text>
+<circle cx="310.0" cy="256.0" r="16" fill="#2f6b4f" stroke="#ffffff" stroke-width="2.5"/>
+<text x="310" y="256.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">11</text>
+<circle cx="420.0" cy="236.0" r="16" fill="#1f77b4" stroke="#ffffff" stroke-width="2.5"/>
+<text x="420" y="236.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">12</text>
+<circle cx="714.0" cy="300.0" r="16" fill="#d62728" stroke="#ffffff" stroke-width="2.5"/>
+<text x="714" y="300.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">13</text>
+<circle cx="528.0" cy="184.0" r="16" fill="#9467bd" stroke="#ffffff" stroke-width="2.5"/>
+<text x="528" y="184.5" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="800" fill="#ffffff" opacity="1">14</text>
+<rect x="900" y="92" width="600" height="894" rx="18" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="928" y="132" text-anchor="start" font-family="DejaVu Sans" font-size="21" font-weight="800" fill="#0f172a" opacity="1">PIECE LEDGER</text>
+<text x="928" y="158" text-anchor="start" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#64748b" opacity="1">Numbers are the statement order; areas are triangle areas.</text>
+<text x="928" y="190" text-anchor="start" font-family="DejaVu Sans" font-size="12" font-weight="800" fill="#94a3b8" opacity="1">#</text>
+<text x="970" y="190" text-anchor="start" font-family="DejaVu Sans" font-size="12" font-weight="800" fill="#94a3b8" opacity="1">AREA</text>
+<text x="1040" y="190" text-anchor="start" font-family="DejaVu Sans" font-size="12" font-weight="800" fill="#94a3b8" opacity="1">COORDINATE TRIPLE</text>
+<line x1="928" y1="202" x2="1472" y2="202" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="928" y="211" width="22" height="22" rx="6" fill="#4e79a7"/>
+<text x="962" y="227" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">01</text>
+<text x="998" y="227" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">8</text>
+<text x="1040" y="227" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(6,2) (10,4) (10,8)</text>
+<rect x="928" y="249" width="22" height="22" rx="6" fill="#f28e2b"/>
+<text x="962" y="265" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">02</text>
+<text x="998" y="265" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">4</text>
+<text x="1040" y="265" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(14,4) (10,4) (6,2)</text>
+<rect x="928" y="287" width="22" height="22" rx="6" fill="#e15759"/>
+<text x="962" y="303" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">03</text>
+<text x="998" y="303" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">4</text>
+<text x="1040" y="303" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(6,2) (2,2) (0,0)</text>
+<rect x="928" y="325" width="22" height="22" rx="6" fill="#76b7b2"/>
+<text x="962" y="341" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">04</text>
+<text x="998" y="341" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">18</text>
+<text x="1040" y="341" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(6,2) (0,0) (18,0)</text>
+<rect x="928" y="363" width="22" height="22" rx="6" fill="#59a14f"/>
+<text x="962" y="379" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">05</text>
+<text x="998" y="379" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">12</text>
+<text x="1040" y="379" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(0,12) (0,0) (2,2)</text>
+<rect x="928" y="401" width="22" height="22" rx="6" fill="#edc948"/>
+<text x="962" y="417" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">06</text>
+<text x="998" y="417" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">4</text>
+<text x="1040" y="417" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(0,12) (2,2) (2,6)</text>
+<rect x="928" y="439" width="22" height="22" rx="6" fill="#b07aa1"/>
+<text x="962" y="455" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">07</text>
+<text x="998" y="455" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">12</text>
+<text x="1040" y="455" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(0,12) (2,6) (6,6)</text>
+<rect x="928" y="477" width="22" height="22" rx="6" fill="#ff9da7"/>
+<text x="962" y="493" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">08</text>
+<text x="998" y="493" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">8</text>
+<text x="1040" y="493" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(6,6) (6,2) (10,8)</text>
+<rect x="928" y="515" width="22" height="22" rx="6" fill="#9c755f"/>
+<text x="962" y="531" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">09</text>
+<text x="998" y="531" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">20</text>
+<text x="1040" y="531" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(14,4) (6,2) (18,0)</text>
+<rect x="928" y="553" width="22" height="22" rx="6" fill="#bab0ac"/>
+<text x="962" y="569" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">10</text>
+<text x="998" y="569" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">24</text>
+<text x="1040" y="569" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(14,4) (18,0) (18,12)</text>
+<rect x="928" y="591" width="22" height="22" rx="6" fill="#2f6b4f"/>
+<text x="962" y="607" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">11</text>
+<text x="998" y="607" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">18</text>
+<text x="1040" y="607" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(0,12) (6,6) (10,8)</text>
+<rect x="928" y="629" width="22" height="22" rx="6" fill="#1f77b4"/>
+<text x="962" y="645" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">12</text>
+<text x="998" y="645" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">8</text>
+<text x="1040" y="645" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(0,12) (10,8) (14,8)</text>
+<rect x="928" y="667" width="22" height="22" rx="6" fill="#d62728"/>
+<text x="962" y="683" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">13</text>
+<text x="998" y="683" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">8</text>
+<text x="1040" y="683" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(14,8) (14,4) (18,12)</text>
+<rect x="928" y="705" width="22" height="22" rx="6" fill="#9467bd"/>
+<text x="962" y="721" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="800" fill="#0f172a" opacity="1">14</text>
+<text x="998" y="721" text-anchor="start" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#0f172a" opacity="1">36</text>
+<text x="1040" y="721" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#334155" opacity="1">(14,8) (18,12) (0,12)</text>
+<line x1="928" y1="760" x2="1472" y2="760" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="928" y="790" text-anchor="start" font-family="DejaVu Sans" font-size="13" font-weight="800" fill="#0f172a" opacity="1">Canonical Earcut indices:</text>
+<text x="928" y="817" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#475569" opacity="1">5,8,11 | 9,8,5 | 5,4,0 | 5,0,1 | 3,0,4 | 3,4,7</text>
+<text x="928" y="844" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#475569" opacity="1">3,7,6 | 6,5,11 | 9,5,1 | 9,1,2 | 3,6,11 | 3,11,10</text>
+<text x="928" y="871" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#475569" opacity="1">10,9,2 | 10,2,3</text>
+<text x="928" y="898" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#475569" opacity="1"></text>
+<text x="928" y="925" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#475569" opacity="1">Verification: exact index sequence = true; deviation = 0.</text>
+<text x="928" y="952" text-anchor="start" font-family="DejaVu Sans" font-size="12.2" font-weight="400" fill="#475569" opacity="1">All twelve ring edges occur once; both well centers stay empty.</text>
+<rect x="96" y="680" width="756" height="306" rx="18" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="120" y="718" text-anchor="start" font-family="DejaVu Sans" font-size="19" font-weight="800" fill="#0f172a" opacity="1">AREA CHECKS</text>
+<rect x="120" y="738" width="164" height="88" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="202" y="778" text-anchor="middle" font-family="DejaVu Sans" font-size="34" font-weight="800" fill="#2563eb" opacity="1">216</text>
+<text x="202" y="807" text-anchor="middle" font-family="DejaVu Sans" font-size="12.5" font-weight="700" fill="#64748b" opacity="1">outer frame</text>
+<rect x="300" y="738" width="164" height="88" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="382" y="778" text-anchor="middle" font-family="DejaVu Sans" font-size="34" font-weight="800" fill="#dc2626" opacity="1">32</text>
+<text x="382" y="807" text-anchor="middle" font-family="DejaVu Sans" font-size="12.5" font-weight="700" fill="#64748b" opacity="1">two wells removed</text>
+<rect x="480" y="738" width="164" height="88" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="562" y="778" text-anchor="middle" font-family="DejaVu Sans" font-size="34" font-weight="800" fill="#059669" opacity="1">184</text>
+<text x="562" y="807" text-anchor="middle" font-family="DejaVu Sans" font-size="12.5" font-weight="700" fill="#64748b" opacity="1">floor remaining</text>
+<rect x="660" y="738" width="164" height="88" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="742" y="778" text-anchor="middle" font-family="DejaVu Sans" font-size="34" font-weight="800" fill="#7c3aed" opacity="1">0</text>
+<text x="742" y="807" text-anchor="middle" font-family="DejaVu Sans" font-size="12.5" font-weight="700" fill="#64748b" opacity="1">deviation</text>
+<text x="120" y="862" text-anchor="start" font-family="DejaVu Sans" font-size="13.2" font-weight="400" fill="#334155" opacity="1">14 piece areas: 8+4+4+18+12+4+12+8+20+24+18+8+8+36 = 184.</text>
+<text x="120" y="887" text-anchor="start" font-family="DejaVu Sans" font-size="13.2" font-weight="400" fill="#334155" opacity="1">Counting excluded wells as added pieces gives sums 216 / 232 / 248;</text>
+<text x="120" y="912" text-anchor="start" font-family="DejaVu Sans" font-size="13.2" font-weight="400" fill="#334155" opacity="1">relative errors versus 184 are 0.1739 / 0.2609 / 0.3478, so holes must be subtracted.</text>
+<text x="120" y="937" text-anchor="start" font-family="DejaVu Sans" font-size="13.2" font-weight="400" fill="#334155" opacity="1">Centers differ by (8,2); squared distance = 64+4 = 68.</text>
+<text x="120" y="962" text-anchor="start" font-family="DejaVu Sans" font-size="13.2" font-weight="400" fill="#334155" opacity="1">Each well has four sides of squared length 16; both wells sum to 8×16 = 128.</text>
+</svg>

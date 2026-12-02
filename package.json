@@ -15,6 +15,9 @@
   ],
   "scripts": {
     "test": "node --test",
+    "test:twin-wells": "node --test test/twin-wells.test.js",
+    "verify:twin-wells": "node verify/twin-wells.mjs",
+    "render:twin-wells": "node scripts/render-twin-wells.mjs",
     "bench": "node bench/bench-tiles.js",
     "build": "rollup -c",
     "prepublishOnly": "npm test && npm run build",

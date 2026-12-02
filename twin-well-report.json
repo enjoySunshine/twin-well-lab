@@ -1,0 +1,693 @@
+{
+  "generatedAt": "2026-12-02T23:16:09.134Z",
+  "geometry": {
+    "rings": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      [
+        [
+          10,
+          4
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          10,
+          8
+        ]
+      ]
+    ],
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        18,
+        0
+      ],
+      [
+        18,
+        12
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        10,
+        8
+      ]
+    ],
+    "holes": [
+      4,
+      8
+    ],
+    "dimensions": 2
+  },
+  "areas": {
+    "outer": 216,
+    "leftHole": 16,
+    "rightHole": 16,
+    "material": 184,
+    "pieceSum": 184
+  },
+  "pieces": [
+    {
+      "number": 1,
+      "indices": [
+        5,
+        8,
+        11
+      ],
+      "coordinates": [
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "area": 8,
+      "computedArea": 8,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 2,
+      "indices": [
+        9,
+        8,
+        5
+      ],
+      "coordinates": [
+        [
+          14,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "area": 4,
+      "computedArea": 4,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 3,
+      "indices": [
+        5,
+        4,
+        0
+      ],
+      "coordinates": [
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "area": 4,
+      "computedArea": 4,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 4,
+      "indices": [
+        5,
+        0,
+        1
+      ],
+      "coordinates": [
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          0
+        ]
+      ],
+      "area": 18,
+      "computedArea": 18,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 5,
+      "indices": [
+        3,
+        0,
+        4
+      ],
+      "coordinates": [
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "area": 12,
+      "computedArea": 12,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 6,
+      "indices": [
+        3,
+        4,
+        7
+      ],
+      "coordinates": [
+        [
+          0,
+          12
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "area": 4,
+      "computedArea": 4,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 7,
+      "indices": [
+        3,
+        7,
+        6
+      ],
+      "coordinates": [
+        [
+          0,
+          12
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "area": 12,
+      "computedArea": 12,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 8,
+      "indices": [
+        6,
+        5,
+        11
+      ],
+      "coordinates": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "area": 8,
+      "computedArea": 8,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 9,
+      "indices": [
+        9,
+        5,
+        1
+      ],
+      "coordinates": [
+        [
+          14,
+          4
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          18,
+          0
+        ]
+      ],
+      "area": 20,
+      "computedArea": 20,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 10,
+      "indices": [
+        9,
+        1,
+        2
+      ],
+      "coordinates": [
+        [
+          14,
+          4
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "area": 24,
+      "computedArea": 24,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 11,
+      "indices": [
+        3,
+        6,
+        11
+      ],
+      "coordinates": [
+        [
+          0,
+          12
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "area": 18,
+      "computedArea": 18,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 12,
+      "indices": [
+        3,
+        11,
+        10
+      ],
+      "coordinates": [
+        [
+          0,
+          12
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "area": 8,
+      "computedArea": 8,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 13,
+      "indices": [
+        10,
+        9,
+        2
+      ],
+      "coordinates": [
+        [
+          14,
+          8
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "area": 8,
+      "computedArea": 8,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 14,
+      "indices": [
+        10,
+        2,
+        3
+      ],
+      "coordinates": [
+        [
+          14,
+          8
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "area": 36,
+      "computedArea": 36,
+      "matchesStatedArea": true
+    }
+  ],
+  "earcut": {
+    "triangleCount": 14,
+    "indices": [
+      5,
+      8,
+      11,
+      9,
+      8,
+      5,
+      5,
+      4,
+      0,
+      5,
+      0,
+      1,
+      3,
+      0,
+      4,
+      3,
+      4,
+      7,
+      3,
+      7,
+      6,
+      6,
+      5,
+      11,
+      9,
+      5,
+      1,
+      9,
+      1,
+      2,
+      3,
+      6,
+      11,
+      3,
+      11,
+      10,
+      10,
+      9,
+      2,
+      10,
+      2,
+      3
+    ],
+    "canonicalIndices": [
+      5,
+      8,
+      11,
+      9,
+      8,
+      5,
+      5,
+      4,
+      0,
+      5,
+      0,
+      1,
+      3,
+      0,
+      4,
+      3,
+      4,
+      7,
+      3,
+      7,
+      6,
+      6,
+      5,
+      11,
+      9,
+      5,
+      1,
+      9,
+      1,
+      2,
+      3,
+      6,
+      11,
+      3,
+      11,
+      10,
+      10,
+      9,
+      2,
+      10,
+      2,
+      3
+    ],
+    "exactCanonicalMatch": true,
+    "deviation": 0
+  },
+  "inclusionCases": [
+    {
+      "label": "outer rectangle only",
+      "includedHoleArea": 0,
+      "areaSum": 216,
+      "excess": 32,
+      "relativeDeviation": 0.1739
+    },
+    {
+      "label": "outer + left hole pieces",
+      "includedHoleArea": 16,
+      "areaSum": 232,
+      "excess": 48,
+      "relativeDeviation": 0.2609
+    },
+    {
+      "label": "outer + both hole pieces",
+      "includedHoleArea": 32,
+      "areaSum": 248,
+      "excess": 64,
+      "relativeDeviation": 0.3478
+    }
+  ],
+  "holeCenters": [
+    {
+      "name": "left",
+      "point": [
+        4,
+        4
+      ],
+      "square": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "insideHole": true,
+      "coveredByPiece": false
+    },
+    {
+      "name": "right",
+      "point": [
+        12,
+        6
+      ],
+      "square": [
+        10,
+        4,
+        14,
+        8
+      ],
+      "insideHole": true,
+      "coveredByPiece": false
+    }
+  ],
+  "centerGeometry": {
+    "delta": [
+      8,
+      2
+    ],
+    "squaredDistance": 68,
+    "holeEdgeSquaredSum": 128
+  },
+  "checks": [
+    {
+      "name": "outer area is 216",
+      "ok": true,
+      "detail": "216"
+    },
+    {
+      "name": "each square hole has area 16",
+      "ok": true,
+      "detail": "16, 16"
+    },
+    {
+      "name": "material area is 184",
+      "ok": true,
+      "detail": "184"
+    },
+    {
+      "name": "Earcut returns exactly the fourteen stated index triplets in order",
+      "ok": true,
+      "detail": "5,8,11,9,8,5,5,4,0,5,0,1,3,0,4,3,4,7,3,7,6,6,5,11,9,5,1,9,1,2,3,6,11,3,11,10,10,9,2,10,2,3"
+    },
+    {
+      "name": "fourteen piece areas match the statement",
+      "ok": true,
+      "detail": "8,4,4,18,12,4,12,8,20,24,18,8,8,36"
+    },
+    {
+      "name": "piece area sum is 184",
+      "ok": true,
+      "detail": "184"
+    },
+    {
+      "name": "deviation against the holed polygon is 0",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "wrong inclusion deviations are 0.1739, 0.2609, 0.3478",
+      "ok": true,
+      "detail": "0.1739,0.2609,0.3478"
+    },
+    {
+      "name": "hole centers are (4,4) and (12,6)",
+      "ok": true,
+      "detail": "[[4,4],[12,6]]"
+    },
+    {
+      "name": "center delta is (8,2) and squared distance is 68",
+      "ok": true,
+      "detail": "8,2; d²=68"
+    },
+    {
+      "name": "sum of all eight hole edge squared lengths is 128",
+      "ok": true,
+      "detail": "128"
+    },
+    {
+      "name": "both centers remain outside all fourteen material triangles",
+      "ok": true,
+      "detail": "[{\"name\":\"left\",\"point\":[4,4],\"square\":[2,2,6,6],\"insideHole\":true,\"coveredByPiece\":false},{\"name\":\"right\",\"point\":[12,6],\"square\":[10,4,14,8],\"insideHole\":true,\"coveredByPiece\":false}]"
+    }
+  ]
+}
